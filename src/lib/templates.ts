@@ -1,0 +1,131 @@
+import type { TemplateConfig } from "./types";
+
+export const MESSAGE_SUGGESTIONS: string[] = [
+  "Merry Christmas! May your life be filled with love, happiness and endless blessings.",
+  "Wishing you a magical Christmas filled with beautiful memories and unforgettable moments.",
+  "May this Christmas bring warmth, joy and countless reasons to smile.",
+  "Across the miles and through the snow, sending you the warmest holiday cheer and a dazzling New Year!"
+];
+
+export const DEFAULT_TEMPLATES: TemplateConfig[] = [
+  {
+    id: "luxury-golden",
+    name: "Luxury Golden Christmas",
+    category: "Signature Gold",
+    description: "Deep midnight navy velvet illuminated by 24K champagne gold foil and drifting starlight.",
+    tier: "free",
+    enabled: true,
+    featured: true,
+    bgGradient: "linear-gradient(145deg, #071326 0%, #0d2240 55%, #050b16 100%)",
+    cardBg: "#0a1a33",
+    accentColor: "#e8c468",
+    textColor: "#fcf8ef",
+    particleStyle: "gold",
+    badgeText: "Signature Free"
+  },
+  {
+    id: "magical-snowfall",
+    name: "Magical Snowfall",
+    category: "Winter Frost",
+    description: "Crisp arctic sapphire skies with shimmering crystal snowflakes and warm hearth glow.",
+    tier: "free",
+    enabled: true,
+    featured: true,
+    bgGradient: "linear-gradient(145deg, #081c2e 0%, #113554 55%, #06121f 100%)",
+    cardBg: "#0d253b",
+    accentColor: "#bfe8ff",
+    textColor: "#f7fbff",
+    particleStyle: "snow",
+    badgeText: "Free Classic"
+  },
+  {
+    id: "romantic-christmas",
+    name: "Romantic Christmas",
+    category: "Warm Velvet",
+    description: "Deep rose-crimson candlelight paired with rose-gold borders for someone unforgettable.",
+    tier: "free",
+    enabled: true,
+    featured: true,
+    bgGradient: "linear-gradient(145deg, #2b0712 0%, #4d0d21 55%, #160308 100%)",
+    cardBg: "#330916",
+    accentColor: "#f3c1b8",
+    textColor: "#fff6f4",
+    particleStyle: "hearts",
+    badgeText: "Free Love"
+  },
+  {
+    id: "elegant-emerald",
+    name: "Elegant Emerald Christmas",
+    category: "Pine Manor",
+    description: "Rich evergreen pine tones accented with antique brass filigree and glowing ornaments.",
+    tier: "free",
+    enabled: true,
+    featured: false,
+    bgGradient: "linear-gradient(145deg, #052118 0%, #0b3b2b 55%, #03120d 100%)",
+    cardBg: "#07291e",
+    accentColor: "#e5c16c",
+    textColor: "#f6fbf8",
+    particleStyle: "gold",
+    badgeText: "Free Pine"
+  },
+  {
+    id: "santas-wonderland",
+    name: "Santa's Wonderland",
+    category: "Festive Cheer",
+    description: "Warm Christmas crimson & snowy ivory magic inspired by classic holiday storybooks.",
+    tier: "free",
+    enabled: true,
+    featured: false,
+    bgGradient: "linear-gradient(145deg, #3b080e 0%, #6b111b 52%, #1d0407 100%)",
+    cardBg: "#4a0b12",
+    accentColor: "#ffd87d",
+    textColor: "#fffaf2",
+    particleStyle: "snow",
+    badgeText: "Free Festive"
+  },
+  {
+    id: "minimal-white",
+    name: "Minimal White Christmas",
+    category: "Editorial Snow",
+    description: "Porcelain snow-white minimalism with fine champagne-gold hairline borders and serif elegance.",
+    tier: "free",
+    enabled: true,
+    featured: false,
+    bgGradient: "linear-gradient(145deg, #f8f6f1 0%, #ebe6dc 60%, #e0d9cc 100%)",
+    cardBg: "#f9f7f2",
+    accentColor: "#a67c2e",
+    textColor: "#1b2029",
+    particleStyle: "snow",
+    badgeText: "Free Minimal"
+  },
+  {
+    id: "royal-celebration",
+    name: "Royal Christmas Celebration",
+    category: "Luxury Edition",
+    description: "Opulent imperial plum & 24K gold leaf edition crafted for VIP gifting and grand celebrations.",
+    tier: "premium",
+    enabled: true,
+    featured: true,
+    bgGradient: "linear-gradient(145deg, #1b0a29 0%, #34134d 55%, #0f0518 100%)",
+    cardBg: "#220c33",
+    accentColor: "#f5d076",
+    textColor: "#fdf8ff",
+    particleStyle: "royal",
+    badgeText: "Premium"
+  },
+  {
+    id: "cinematic-winter",
+    name: "Cinematic Winter Night",
+    category: "Aurora Atelier",
+    description: "Boreal aurora shimmer over obsidian ice with volumetric starlight and heirloom framing.",
+    tier: "premium_plus",
+    enabled: true,
+    featured: true,
+    bgGradient: "linear-gradient(145deg, #04151c 0%, #0a2e38 52%, #02090d 100%)",
+    cardBg: "#061e26",
+    accentColor: "#8ef0dc",
+    textColor: "#f2fffc",
+    particleStyle: "aurora",
+    badgeText: "Premium Plus"
+  }
+];
